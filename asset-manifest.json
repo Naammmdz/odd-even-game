@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/odd-even-game/static/css/main.d0d0ede4.css",
+    "main.js": "/odd-even-game/static/js/main.5506b9a6.js",
+    "static/js/453.11cd33e8.chunk.js": "/odd-even-game/static/js/453.11cd33e8.chunk.js",
+    "index.html": "/odd-even-game/index.html",
+    "main.d0d0ede4.css.map": "/odd-even-game/static/css/main.d0d0ede4.css.map",
+    "main.5506b9a6.js.map": "/odd-even-game/static/js/main.5506b9a6.js.map",
+    "453.11cd33e8.chunk.js.map": "/odd-even-game/static/js/453.11cd33e8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0d0ede4.css",
+    "static/js/main.5506b9a6.js"
+  ]
+}
